@@ -1,0 +1,85 @@
+{
+  "plans": [
+    {
+      "date": "2025-11-24",
+      "location": "Berlin",
+      "user_id": "default",
+      "weather": {
+        "condition": "Snowy",
+        "temperature": 20,
+        "humidity": 50,
+        "description": "snowy weather",
+        "location": "Berlin"
+      },
+      "activities": [
+        {
+          "name": "Skiing",
+          "type": "sport",
+          "priority": 5,
+          "description": "Winter sports fun"
+        },
+        {
+          "name": "Building Snowman",
+          "type": "outdoor",
+          "priority": 4,
+          "description": "Classic winter activity"
+        },
+        {
+          "name": "Hot Chocolate by Fire",
+          "type": "relaxation",
+          "priority": 4,
+          "description": "Cozy relaxation"
+        },
+        {
+          "name": "Winter Photography",
+          "type": "outdoor",
+          "priority": 3,
+          "description": "Capture snowy scenes"
+        }
+      ],
+      "updated_at": "2025-11-24T12:09:23.235513",
+      "_id": "doc_1_1763971137.060347"
+    },
+    {
+      "_id": "plan_2024-01-01_Test City_test_user",
+      "date": "2024-01-01",
+      "location": "Test City",
+      "user_id": "test_user",
+      "weather": {
+        "condition": "Sunny",
+        "temperature": 25
+      },
+      "activities": [
+        {
+          "name": "Testing",
+          "type": "indoor",
+          "priority": 1
+        }
+      ],
+      "updated_at": "2025-11-24T12:09:22.820859"
+    }
+  ],
+  "test_collection": [
+    {
+      "name": "test_document",
+      "value": 100,
+      "_id": "doc_1_1763971167.306238",
+      "updated_at": "2025-11-24T07:59:27.307245"
+    },
+    {
+      "name": "test_document",
+      "value": 42,
+      "_id": "doc_2_1763985825.218976"
+    },
+    {
+      "name": "test_document",
+      "value": 42,
+      "_id": "doc_3_1763986022.407623"
+    },
+    {
+      "name": "test_document",
+      "value": 42,
+      "_id": "doc_4_1763986162.831009"
+    }
+  ]
+}

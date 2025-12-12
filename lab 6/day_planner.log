@@ -1,0 +1,519 @@
+[INFO] 2025-11-16 12:39:28 Observer attached: DayPlanner
+[INFO] 2025-11-16 12:39:29 Starting Smart Day Planner
+[INFO] 2025-11-16 12:44:50 Shutting down Smart Day Planner
+[INFO] 2025-11-16 12:44:52 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-16 12:44:52 Observer attached: DayPlanner
+[INFO] 2025-11-16 12:44:52 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:44:52 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:44:52 Starting Smart Day Planner
+[INFO] 2025-11-16 12:44:52 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:44:52 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:46:31 Shutting down Smart Day Planner
+[INFO] 2025-11-16 12:46:33 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-16 12:46:33 Observer attached: DayPlanner
+[INFO] 2025-11-16 12:46:33 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-16 12:46:33 Weather services imported successfully
+[INFO] 2025-11-16 12:46:33 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:46:33 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:46:33 Starting Smart Day Planner
+[INFO] 2025-11-16 12:46:33 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:46:33 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:46:33 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:46:33 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:46:33 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:46:33 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-16 12:46:33 Custom scheduler started with 3 jobs
+[INFO] 2025-11-16 12:46:33 Custom scheduler started successfully
+[INFO] 2025-11-16 12:46:33 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:46:33 Default city: Berlin
+[INFO] 2025-11-16 12:46:33 Starting custom scheduler loop
+[INFO] 2025-11-16 12:46:38 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:46:38 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:46:38 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:46:38 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-16 12:46:38 Scheduler already running
+[INFO] 2025-11-16 12:46:38 Custom scheduler started successfully
+[INFO] 2025-11-16 12:46:38 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:46:38 Default city: Berlin
+[INFO] 2025-11-16 12:48:40 Shutting down Smart Day Planner
+[INFO] 2025-11-16 12:48:40 Custom scheduler stopped
+[INFO] 2025-11-16 12:48:41 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-16 12:48:41 Observer attached: DayPlanner
+[INFO] 2025-11-16 12:48:41 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-16 12:48:41 Weather services imported successfully
+[INFO] 2025-11-16 12:48:41 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:48:41 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:48:41 Starting Smart Day Planner
+[INFO] 2025-11-16 12:48:41 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:48:41 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:48:41 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:48:41 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:48:41 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:48:41 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-16 12:48:41 Custom scheduler started with 3 jobs
+[INFO] 2025-11-16 12:48:41 Custom scheduler started successfully
+[INFO] 2025-11-16 12:48:41 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:48:41 Default city: Berlin
+[INFO] 2025-11-16 12:48:41 Starting custom scheduler loop
+[INFO] 2025-11-16 12:48:46 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:48:46 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:48:46 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:48:46 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-16 12:48:46 Scheduler already running
+[INFO] 2025-11-16 12:48:46 Custom scheduler started successfully
+[INFO] 2025-11-16 12:48:46 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:48:46 Default city: Berlin
+[INFO] 2025-11-16 12:50:50 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-16 12:50:50 Observer attached: DayPlanner
+[INFO] 2025-11-16 12:50:50 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-16 12:50:50 Weather services imported successfully
+[INFO] 2025-11-16 12:50:50 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:50:50 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:50:50 Starting Smart Day Planner
+[INFO] 2025-11-16 12:50:50 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-16 12:50:50 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-16 12:50:50 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:50:50 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:50:50 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:50:50 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-16 12:50:50 Custom scheduler started with 3 jobs
+[INFO] 2025-11-16 12:50:50 Custom scheduler started successfully
+[INFO] 2025-11-16 12:50:50 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:50:50 Default city: Berlin
+[INFO] 2025-11-16 12:50:50 Starting custom scheduler loop
+[INFO] 2025-11-16 12:50:55 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-16 12:50:55 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-16 12:50:55 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-16 12:50:55 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-16 12:50:55 Scheduler already running
+[INFO] 2025-11-16 12:50:55 Custom scheduler started successfully
+[INFO] 2025-11-16 12:50:55 Weather updates every 1800 seconds
+[INFO] 2025-11-16 12:50:55 Default city: Berlin
+[INFO] 2025-11-16 12:52:08 Fetching mock weather data for Berlin
+[INFO] 2025-11-16 12:52:08 Weather updated for Berlin: WeatherCondition.SUNNY
+[INFO] 2025-11-16 12:52:08 DayPlanner received weather update: WeatherCondition.SUNNY
+[ERROR] 2025-11-16 12:52:08 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-16 12:52:08 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:52:08 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-16 12:52:40 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:52:40 Weather updated for Lviv: WeatherCondition.CLOUDY
+[INFO] 2025-11-16 12:52:40 DayPlanner received weather update: WeatherCondition.CLOUDY
+[ERROR] 2025-11-16 12:52:40 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-16 12:52:40 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:52:40 Generated new plan with 4 activities for Lviv
+[INFO] 2025-11-16 12:53:05 User preferences updated for user default
+[INFO] 2025-11-16 12:53:08 User preferences updated for user default
+[INFO] 2025-11-16 12:53:10 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:53:10 Weather updated for Lviv: WeatherCondition.CLOUDY
+[INFO] 2025-11-16 12:53:10 DayPlanner received weather update: WeatherCondition.CLOUDY
+[ERROR] 2025-11-16 12:53:10 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:53:10 Generated new plan with 1 activities for Lviv
+[INFO] 2025-11-16 12:53:42 Health check - System: healthy, Uptime: 0h 5m 0s, Requests: 0, Errors: 0
+[INFO] 2025-11-16 12:53:47 Health check - System: healthy, Uptime: 0h 5m 5s, Requests: 0, Errors: 0
+[INFO] 2025-11-16 12:54:45 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:54:45 Weather updated for Lviv: WeatherCondition.SUNNY
+[INFO] 2025-11-16 12:54:45 DayPlanner received weather update: WeatherCondition.SUNNY
+[ERROR] 2025-11-16 12:54:45 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:54:45 Generated new plan with 4 activities for Lviv
+[INFO] 2025-11-16 12:54:48 User preferences updated for user default
+[INFO] 2025-11-16 12:54:51 User preferences updated for user default
+[INFO] 2025-11-16 12:54:52 User preferences updated for user default
+[INFO] 2025-11-16 12:54:53 User preferences updated for user default
+[INFO] 2025-11-16 12:54:54 User preferences updated for user default
+[INFO] 2025-11-16 12:54:57 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:54:57 Weather updated for Lviv: WeatherCondition.RAINY
+[INFO] 2025-11-16 12:54:57 DayPlanner received weather update: WeatherCondition.RAINY
+[ERROR] 2025-11-16 12:54:57 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:54:57 Generated new plan with 3 activities for Lviv
+[INFO] 2025-11-16 12:55:01 User preferences updated for user default
+[INFO] 2025-11-16 12:55:02 User preferences updated for user default
+[INFO] 2025-11-16 12:55:04 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:55:04 Weather updated for Lviv: WeatherCondition.RAINY
+[INFO] 2025-11-16 12:55:04 DayPlanner received weather update: WeatherCondition.RAINY
+[ERROR] 2025-11-16 12:55:04 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:55:04 Generated new plan with 1 activities for Lviv
+[INFO] 2025-11-16 12:55:11 User preferences updated for user default
+[INFO] 2025-11-16 12:55:12 Fetching mock weather data for Lviv
+[INFO] 2025-11-16 12:55:12 Weather updated for Lviv: WeatherCondition.CLOUDY
+[INFO] 2025-11-16 12:55:12 DayPlanner received weather update: WeatherCondition.CLOUDY
+[ERROR] 2025-11-16 12:55:12 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-16 12:55:12 Generated new plan with 4 activities for Lviv
+[WARNING] 2025-11-17 13:39:31 Could not load fallback storage: Expecting value: line 40 column 21 (char 956)
+[INFO] 2025-11-17 13:39:31 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-17 13:39:31 Observer attached: DayPlanner
+[INFO] 2025-11-17 13:39:31 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-17 13:39:31 Weather services imported successfully
+[INFO] 2025-11-17 13:39:31 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:39:31 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:39:31 Starting Smart Day Planner
+[INFO] 2025-11-17 13:39:31 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:39:31 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:39:31 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:39:31 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:39:31 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:39:31 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-17 13:39:31 Custom scheduler started with 3 jobs
+[INFO] 2025-11-17 13:39:31 Custom scheduler started successfully
+[INFO] 2025-11-17 13:39:31 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:39:31 Default city: Berlin
+[INFO] 2025-11-17 13:39:31 Starting custom scheduler loop
+[INFO] 2025-11-17 13:39:36 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:39:36 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:39:36 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:39:36 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-17 13:39:36 Scheduler already running
+[INFO] 2025-11-17 13:39:36 Custom scheduler started successfully
+[INFO] 2025-11-17 13:39:36 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:39:36 Default city: Berlin
+[WARNING] 2025-11-17 13:42:09 Could not load fallback storage: Expecting value: line 40 column 21 (char 956)
+[INFO] 2025-11-17 13:42:09 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-17 13:42:09 Observer attached: DayPlanner
+[INFO] 2025-11-17 13:42:09 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-17 13:42:09 Weather services imported successfully
+[INFO] 2025-11-17 13:42:09 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:42:09 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:42:09 Starting Smart Day Planner
+[INFO] 2025-11-17 13:42:09 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:42:09 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:42:09 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:42:09 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:42:09 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:42:09 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-17 13:42:09 Custom scheduler started with 3 jobs
+[INFO] 2025-11-17 13:42:09 Custom scheduler started successfully
+[INFO] 2025-11-17 13:42:09 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:42:09 Default city: Berlin
+[INFO] 2025-11-17 13:42:09 Starting custom scheduler loop
+[INFO] 2025-11-17 13:42:14 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:42:14 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:42:14 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:42:14 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-17 13:42:14 Scheduler already running
+[INFO] 2025-11-17 13:42:14 Custom scheduler started successfully
+[INFO] 2025-11-17 13:42:14 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:42:14 Default city: Berlin
+[WARNING] 2025-11-17 13:43:01 Could not load fallback storage: Expecting value: line 40 column 21 (char 956)
+[INFO] 2025-11-17 13:43:01 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-17 13:43:01 Observer attached: DayPlanner
+[INFO] 2025-11-17 13:43:01 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-17 13:43:01 Weather services imported successfully
+[INFO] 2025-11-17 13:43:01 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:43:01 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:43:01 Starting Smart Day Planner
+[INFO] 2025-11-17 13:43:01 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-17 13:43:01 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-17 13:43:01 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:43:01 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:43:01 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:43:01 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-17 13:43:01 Custom scheduler started with 3 jobs
+[INFO] 2025-11-17 13:43:01 Custom scheduler started successfully
+[INFO] 2025-11-17 13:43:01 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:43:01 Default city: Berlin
+[INFO] 2025-11-17 13:43:01 Starting custom scheduler loop
+[INFO] 2025-11-17 13:43:06 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-17 13:43:06 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-17 13:43:06 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-17 13:43:06 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-17 13:43:06 Scheduler already running
+[INFO] 2025-11-17 13:43:06 Custom scheduler started successfully
+[INFO] 2025-11-17 13:43:06 Weather updates every 1800 seconds
+[INFO] 2025-11-17 13:43:06 Default city: Berlin
+[INFO] 2025-11-17 13:48:01 Health check - System: healthy, Uptime: 0h 5m 0s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 13:48:06 Health check - System: healthy, Uptime: 0h 5m 5s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 13:53:02 Health check - System: healthy, Uptime: 0h 10m 0s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 13:53:07 Health check - System: healthy, Uptime: 0h 10m 5s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 13:58:02 Health check - System: healthy, Uptime: 0h 15m 1s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 13:58:07 Health check - System: healthy, Uptime: 0h 15m 6s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 14:03:03 Health check - System: healthy, Uptime: 0h 20m 2s, Requests: 0, Errors: 0
+[INFO] 2025-11-17 14:03:08 Health check - System: healthy, Uptime: 0h 20m 7s, Requests: 0, Errors: 0
+[WARNING] 2025-11-23 21:58:52 Could not load fallback storage: Expecting value: line 40 column 21 (char 956)
+[INFO] 2025-11-23 21:58:52 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-23 21:58:52 Observer attached: DayPlanner
+[INFO] 2025-11-23 21:58:52 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-23 21:58:52 Weather services imported successfully
+[INFO] 2025-11-23 21:58:52 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-23 21:58:52 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-23 21:58:52 Starting Smart Day Planner
+[INFO] 2025-11-23 21:58:52 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-23 21:58:52 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-23 21:58:52 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 21:58:52 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 21:58:52 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 21:58:52 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-23 21:58:52 Custom scheduler started with 3 jobs
+[INFO] 2025-11-23 21:58:52 Custom scheduler started successfully
+[INFO] 2025-11-23 21:58:52 Weather updates every 1800 seconds
+[INFO] 2025-11-23 21:58:52 Default city: Berlin
+[INFO] 2025-11-23 21:58:52 Starting custom scheduler loop
+[INFO] 2025-11-23 21:58:57 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 21:58:57 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 21:58:57 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 21:58:57 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-23 21:58:57 Scheduler already running
+[INFO] 2025-11-23 21:58:57 Custom scheduler started successfully
+[INFO] 2025-11-23 21:58:57 Weather updates every 1800 seconds
+[INFO] 2025-11-23 21:58:57 Default city: Berlin
+[INFO] 2025-11-23 21:59:05 Fetching mock weather data for Berlin
+[INFO] 2025-11-23 21:59:05 Weather updated for Berlin: WeatherCondition.RAINY
+[INFO] 2025-11-23 21:59:05 DayPlanner received weather update: WeatherCondition.RAINY
+[ERROR] 2025-11-23 21:59:05 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-23 21:59:05 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-23 21:59:05 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-23 22:00:41 Shutting down Smart Day Planner
+[INFO] 2025-11-23 22:00:41 Custom scheduler stopped
+[WARNING] 2025-11-23 22:21:32 Could not load fallback storage: Expecting value: line 40 column 21 (char 958)
+[INFO] 2025-11-23 22:21:32 Motor package is available - MongoDB can be used
+[ERROR] 2025-11-23 22:21:32 Database not available
+[INFO] 2025-11-23 22:21:32 Observer attached: DayPlanner
+[INFO] 2025-11-23 22:21:32 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-23 22:21:32 Weather services imported successfully
+[INFO] 2025-11-23 22:21:37 Connecting to MongoDB: mongodb://mongo:27017
+[INFO] 2025-11-23 22:21:37 Starting Smart Day Planner
+[INFO] 2025-11-23 22:21:37 Connecting to MongoDB: mongodb://mongo:27017
+[INFO] 2025-11-23 22:21:42 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 22:21:42 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 22:21:42 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 22:21:42 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-23 22:21:42 Custom scheduler started with 3 jobs
+[INFO] 2025-11-23 22:21:42 Custom scheduler started successfully
+[INFO] 2025-11-23 22:21:42 Weather updates every 1800 seconds
+[INFO] 2025-11-23 22:21:42 Default city: Berlin
+[INFO] 2025-11-23 22:21:42 Starting custom scheduler loop
+[ERROR] 2025-11-23 22:22:07 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 69236cd18ba291ec0b3288ee, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-23 22:22:07 Switching to fallback storage system
+[ERROR] 2025-11-23 22:22:07 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 69236cd18ba291ec0b3288ef, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-23 22:22:07 Switching to fallback storage system
+[INFO] 2025-11-23 22:22:07 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 22:22:07 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 22:22:07 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 22:22:07 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-23 22:22:07 Scheduler already running
+[INFO] 2025-11-23 22:22:07 Custom scheduler started successfully
+[INFO] 2025-11-23 22:22:07 Weather updates every 1800 seconds
+[INFO] 2025-11-23 22:22:07 Default city: Berlin
+[INFO] 2025-11-23 22:22:18 Shutting down Smart Day Planner
+[INFO] 2025-11-23 22:22:18 Custom scheduler stopped
+[WARNING] 2025-11-23 22:22:33 Could not load fallback storage: Expecting value: line 40 column 21 (char 958)
+[INFO] 2025-11-23 22:22:33 Motor package is available - MongoDB can be used
+[ERROR] 2025-11-23 22:22:33 Database not available
+[INFO] 2025-11-23 22:22:33 Observer attached: DayPlanner
+[INFO] 2025-11-23 22:22:33 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-23 22:22:33 Weather services imported successfully
+[INFO] 2025-11-23 22:22:38 Connecting to MongoDB: mongodb://mongo:27017
+[INFO] 2025-11-23 22:22:39 Starting Smart Day Planner
+[INFO] 2025-11-23 22:22:39 Connecting to MongoDB: mongodb://mongo:27017
+[INFO] 2025-11-23 22:22:44 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 22:22:44 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 22:22:44 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 22:22:44 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-23 22:22:44 Custom scheduler started with 3 jobs
+[INFO] 2025-11-23 22:22:44 Custom scheduler started successfully
+[INFO] 2025-11-23 22:22:44 Weather updates every 1800 seconds
+[INFO] 2025-11-23 22:22:44 Default city: Berlin
+[INFO] 2025-11-23 22:22:44 Starting custom scheduler loop
+[ERROR] 2025-11-23 22:23:09 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 69236d0e1317c3f706ae6b83, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-23 22:23:09 Switching to fallback storage system
+[ERROR] 2025-11-23 22:23:09 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 69236d0f1317c3f706ae6b84, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-23 22:23:09 Switching to fallback storage system
+[INFO] 2025-11-23 22:23:09 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-23 22:23:09 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-23 22:23:09 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-23 22:23:09 Added job: data_cleanup (every 3600 seconds)
+[WARNING] 2025-11-23 22:23:09 Scheduler already running
+[INFO] 2025-11-23 22:23:09 Custom scheduler started successfully
+[INFO] 2025-11-23 22:23:09 Weather updates every 1800 seconds
+[INFO] 2025-11-23 22:23:09 Default city: Berlin
+[WARNING] 2025-11-24 09:58:17 Could not load fallback storage: Expecting value: line 40 column 21 (char 958)
+[INFO] 2025-11-24 09:58:17 Motor package is available - MongoDB can be used
+[INFO] 2025-11-24 09:58:20 Connecting to MongoDB: mongodb://mongo:27017
+[ERROR] 2025-11-24 09:58:50 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 6924101ca550a8e7a03f48b0, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-24 09:58:50 Switching to fallback storage system
+[INFO] 2025-11-24 09:58:50 Observer attached: DayPlanner
+[INFO] 2025-11-24 09:58:51 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 09:58:51 Weather services imported successfully
+[INFO] 2025-11-24 09:58:56 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 09:58:56 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 09:58:56 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 09:58:56 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 09:58:56 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 09:58:56 Custom scheduler started successfully
+[INFO] 2025-11-24 09:58:56 Weather updates every 1800 seconds
+[INFO] 2025-11-24 09:58:56 Default city: Berlin
+[INFO] 2025-11-24 09:58:56 Starting custom scheduler loop
+[INFO] 2025-11-24 09:58:57 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 09:58:57 Weather updated for Berlin: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 09:58:57 DayPlanner received weather update: WeatherCondition.CLOUDY
+[ERROR] 2025-11-24 09:58:57 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-24 09:58:57 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-24 09:58:57 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:58:57 User preferences updated for user default
+[INFO] 2025-11-24 09:58:57 Connecting to MongoDB: mongodb://mongo:27017
+[ERROR] 2025-11-24 09:59:27 Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 69241041a550a8e7a03f48b1, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed')>]>
+[INFO] 2025-11-24 09:59:27 Switching to fallback storage system
+[ERROR] 2025-11-24 09:59:27 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-24 09:59:27 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-24 09:59:27 Could not save fallback storage: Object of type datetime is not JSON serializable
+[ERROR] 2025-11-24 09:59:27 Could not save fallback storage: Object of type datetime is not JSON serializable
+[INFO] 2025-11-24 09:59:27 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 09:59:27 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:59:27 User preferences updated for user default
+[INFO] 2025-11-24 09:59:27 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 09:59:27 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:59:27 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 09:59:27 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:59:27 DayPlanner received weather update: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 09:59:27 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:59:27 DayPlanner received weather update: WeatherCondition.SNOWY
+[INFO] 2025-11-24 09:59:27 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 09:59:27 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 09:59:27 Observer attached: MockObserver
+[INFO] 2025-11-24 09:59:27 Weather updated for Berlin: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:01:48 Loaded data from fallback storage: fallback_storage.json
+[INFO] 2025-11-24 14:01:48 Collections: ['plans', 'test_collection']
+[INFO] 2025-11-24 14:01:48 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-24 14:01:48 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:01:48 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:01:48 Observer attached: DayPlanner
+[INFO] 2025-11-24 14:01:48 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 14:01:48 Weather services imported successfully
+[INFO] 2025-11-24 14:01:53 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 14:01:53 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 14:01:53 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 14:01:53 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 14:01:53 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 14:01:53 Custom scheduler started successfully
+[INFO] 2025-11-24 14:01:53 Weather updates every 1800 seconds
+[INFO] 2025-11-24 14:01:53 Default city: Berlin
+[INFO] 2025-11-24 14:01:53 Starting custom scheduler loop
+[INFO] 2025-11-24 14:03:03 Loaded data from fallback storage: fallback_storage.json
+[INFO] 2025-11-24 14:03:03 Collections: ['plans', 'test_collection']
+[INFO] 2025-11-24 14:03:03 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-24 14:03:03 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:03:03 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:03:03 Observer attached: DayPlanner
+[INFO] 2025-11-24 14:03:03 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 14:03:03 Weather services imported successfully
+[INFO] 2025-11-24 14:03:08 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 14:03:08 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 14:03:08 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 14:03:08 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 14:03:08 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 14:03:08 Custom scheduler started successfully
+[INFO] 2025-11-24 14:03:08 Weather updates every 1800 seconds
+[INFO] 2025-11-24 14:03:08 Default city: Berlin
+[INFO] 2025-11-24 14:03:08 Starting custom scheduler loop
+[INFO] 2025-11-24 14:03:38 Loaded data from fallback storage: fallback_storage.json
+[INFO] 2025-11-24 14:03:38 Collections: ['plans', 'test_collection']
+[INFO] 2025-11-24 14:03:38 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-24 14:03:38 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:03:38 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:03:38 Observer attached: DayPlanner
+[INFO] 2025-11-24 14:03:38 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 14:03:38 Weather services imported successfully
+[INFO] 2025-11-24 14:03:43 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 14:03:43 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 14:03:43 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 14:03:43 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 14:03:43 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 14:03:43 Custom scheduler started successfully
+[INFO] 2025-11-24 14:03:43 Weather updates every 1800 seconds
+[INFO] 2025-11-24 14:03:43 Default city: Berlin
+[INFO] 2025-11-24 14:03:43 Starting custom scheduler loop
+[INFO] 2025-11-24 14:03:45 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:03:45 Weather updated for Berlin: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 User preferences updated for user default
+[INFO] 2025-11-24 14:03:45 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:03:45 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 User preferences updated for user default
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 DayPlanner received weather update: WeatherCondition.SNOWY
+[INFO] 2025-11-24 14:03:45 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:03:45 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:03:45 Observer attached: MockObserver
+[INFO] 2025-11-24 14:03:45 Weather updated for Berlin: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:06:56 Loaded data from fallback storage: fallback_storage.json
+[INFO] 2025-11-24 14:06:56 Collections: ['plans', 'test_collection']
+[INFO] 2025-11-24 14:06:56 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-24 14:06:56 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:06:56 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:06:56 Observer attached: DayPlanner
+[INFO] 2025-11-24 14:06:56 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 14:06:56 Weather services imported successfully
+[INFO] 2025-11-24 14:07:01 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 14:07:01 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 14:07:01 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 14:07:01 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 14:07:01 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 14:07:01 Custom scheduler started successfully
+[INFO] 2025-11-24 14:07:01 Weather updates every 1800 seconds
+[INFO] 2025-11-24 14:07:01 Default city: Berlin
+[INFO] 2025-11-24 14:07:01 Starting custom scheduler loop
+[INFO] 2025-11-24 14:07:02 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:07:02 Weather updated for Berlin: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 User preferences updated for user default
+[INFO] 2025-11-24 14:07:02 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:07:02 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 User preferences updated for user default
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 DayPlanner received weather update: WeatherCondition.SNOWY
+[INFO] 2025-11-24 14:07:02 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:07:02 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:07:02 Observer attached: MockObserver
+[INFO] 2025-11-24 14:07:02 Weather updated for Berlin: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:09:17 Loaded data from fallback storage: fallback_storage.json
+[INFO] 2025-11-24 14:09:17 Collections: ['plans', 'test_collection']
+[INFO] 2025-11-24 14:09:17 Motor package not found - Using fallback JSON storage system
+[INFO] 2025-11-24 14:09:17 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:09:17 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:09:17 Observer attached: DayPlanner
+[INFO] 2025-11-24 14:09:17 Custom scheduler initialized (no external dependencies)
+[INFO] 2025-11-24 14:09:17 Weather services imported successfully
+[INFO] 2025-11-24 14:09:22 Starting custom scheduler (no external dependencies required)
+[INFO] 2025-11-24 14:09:22 Added job: weather_update (every 1800 seconds)
+[INFO] 2025-11-24 14:09:22 Added job: health_check (every 300 seconds)
+[INFO] 2025-11-24 14:09:22 Added job: data_cleanup (every 3600 seconds)
+[INFO] 2025-11-24 14:09:22 Custom scheduler started with 3 jobs
+[INFO] 2025-11-24 14:09:22 Custom scheduler started successfully
+[INFO] 2025-11-24 14:09:22 Weather updates every 1800 seconds
+[INFO] 2025-11-24 14:09:22 Default city: Berlin
+[INFO] 2025-11-24 14:09:22 Starting custom scheduler loop
+[INFO] 2025-11-24 14:09:22 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:09:22 Weather updated for Berlin: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:09:22 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:09:22 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:22 User preferences updated for user default
+[INFO] 2025-11-24 14:09:22 Using fallback storage system (no MongoDB needed)
+[INFO] 2025-11-24 14:09:22 Data will be stored in: fallback_storage.json
+[INFO] 2025-11-24 14:09:23 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:09:23 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:23 User preferences updated for user default
+[INFO] 2025-11-24 14:09:23 DayPlanner received weather update: WeatherCondition.SUNNY
+[INFO] 2025-11-24 14:09:23 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:23 DayPlanner received weather update: WeatherCondition.RAINY
+[INFO] 2025-11-24 14:09:23 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:23 DayPlanner received weather update: WeatherCondition.CLOUDY
+[INFO] 2025-11-24 14:09:23 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:23 DayPlanner received weather update: WeatherCondition.SNOWY
+[INFO] 2025-11-24 14:09:23 Generated new plan with 4 activities for Berlin
+[INFO] 2025-11-24 14:09:23 Fetching mock weather data for Berlin
+[INFO] 2025-11-24 14:09:23 Observer attached: MockObserver
+[INFO] 2025-11-24 14:09:23 Weather updated for Berlin: WeatherCondition.SUNNY

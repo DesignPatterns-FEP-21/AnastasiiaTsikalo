@@ -1,0 +1,30 @@
+{
+  "ports": [
+    {"latitude": 40.71, "longitude": -74.01},
+    {"latitude": 34.05, "longitude": -118.24}
+  ],
+  "containers": [
+    {"weight": 2000},
+    {"weight": 5000, "type": "R"},
+    {"weight": 4000, "type": "L"},
+    {"weight": 3500}
+  ],
+  "ships": [
+    {
+      "port_id": 0,
+      "total_weight_capacity": 20000,
+      "max_number_of_all_containers": 5,
+      "max_number_of_heavy_containers": 2,
+      "max_number_of_refrigerated_containers": 1,
+      "max_number_of_liquid_containers": 1,
+      "fuel_consumption_per_km": 2.5
+    }
+  ],
+  "actions": [
+    {"type": "load", "ship_id": 0, "container_id": 0},
+    {"type": "load", "ship_id": 0, "container_id": 1},
+    {"type": "refuel", "ship_id": 0, "fuel_amount": 60000},
+    {"type": "sail", "ship_id": 0, "port_id": 1},
+    {"type": "unload", "ship_id": 0, "container_id": 0}
+  ]
+}
